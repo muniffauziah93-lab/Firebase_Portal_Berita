@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609454994380",
+    "project_id": "projectberita-6b449",
+    "storage_bucket": "projectberita-6b449.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609454994380:android:50d9eef6a924523325e369",
+        "android_client_info": {
+          "package_name": "com.example.flutter_berita"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6qV4zxpj9UyLj_Ldap2-Azq9Nl6xGX-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
